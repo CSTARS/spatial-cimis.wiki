@@ -1,5 +1,7 @@
 ## Problems with the Clear sky fraction
 
+![201901004 Instantaneous Radiation for 0830PST](images/0830PST-Gi.jpg)
+
 ## Problems with the Cloud Shadows
 
 ![201901004 surface reflectance for 1400PST](images/20191004_1400PST-P.jpg)
