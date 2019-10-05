@@ -1,6 +1,6 @@
 ## Problems with the Clear sky fraction
 
-![201901004 Instantaneous Radiation for 0830PST](images/0830PST-Gi.jpg)
+![201901004 Instantaneous Radiation for 0840PST](images/0840PST-Gi.jpg)
 
 ## Problems with the Cloud Shadows
 
