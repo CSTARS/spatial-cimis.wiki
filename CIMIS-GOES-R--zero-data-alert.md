@@ -1,5 +1,7 @@
 A CIMIS GOES-R Zero alert comes when bad data gets interjected into the goes16 processing.  These data need to be removed from the solar mapset for proper processing.
 
+This might also be identified in the [Users' Guide](https://ucdavis.app.box.com/file/496097923869)
+
 ## Notices
 
 Notices will show up in the goes-R slack and as pushover notifications.  One discovered, you can look at all status at: https://status.cstars.ucdavis.edu/
