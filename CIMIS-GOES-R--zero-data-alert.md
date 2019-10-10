@@ -38,4 +38,4 @@ This is also in the cronjob, and can get reset there.
 
 Multiple Dates around 2019-10-01 thru 2019-10-?? had consistent zero alerts for the 0830PST-B2 images.  It's not consistent what's happening, but here's an example showing the dropout
 
-![2019-10-10 @8:30AM](/images/20191010T0830PST_sm.jpg)
+![2019-10-10 @8:30AM](images/20191010T0830PST_sm.jpg)
